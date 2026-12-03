@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-02T04:00:25.543Z",
+  "timestamp": "2026-12-03T03:40:17.266Z",
   "source_scores": {
     "news": {
-      "score": -0.024226026498753765,
+      "score": -0.018816511771057226,
       "confidence": 1,
       "source": "NewsSentimentAnalyzer",
-      "timestamp": "2026-12-02T04:00:25.543Z"
+      "timestamp": "2026-12-03T03:40:17.266Z"
     },
     "fear_and_greed": {
-      "score": -0.76,
+      "score": -0.74,
       "confidence": 1,
       "source": "FearAndGreedAnalyzer",
-      "timestamp": "2026-12-02T04:00:25.543Z"
+      "timestamp": "2026-12-03T03:40:17.266Z"
     }
   },
   "aggregate": {
-    "score": -0.3185,
+    "score": -0.3073,
     "signal": "BEARISH"
   }
 }
